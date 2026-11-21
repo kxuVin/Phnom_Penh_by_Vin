@@ -1,0 +1,128 @@
+{
+  "shop": "បងរំដួលកាហ្វេឆ្ងាញ់",
+  "tagline": "អូសមើលលេងៗបាន 😭",
+  "categories": [
+    {
+      "id": "hot",
+      "label": "Matcha",
+      "items": [
+        {
+          "id": "cappuccino",
+          "name": "ម៉ាឆាឡាតេ",
+          "price": "២០០០៛ ឡើង",
+          "art": "cappuccino",
+          "img": "5366188c451f8a9c56f8686cac45ff26"
+        },
+        {
+          "id": "mocha",
+          "name": "ម៉ាឆាស្ត្របឺរី",
+          "price": "២៥០០៛ ឡើង",
+          "art": "mocha",
+          "img": "00c8aacd838f14d8adc059fd1e53a03b"
+        },
+        {
+          "id": "imwolpx9w2w74",
+          "name": "ម៉ាឆាដូងគ្រីម",
+          "price": "២០០០៛ ឡើង",
+          "art": null,
+          "img": "4913610075b4cb223181baef9d58bd0d"
+        }
+      ]
+    },
+    {
+      "id": "iced",
+      "label": "Iced coffee",
+      "items": [
+        {
+          "id": "iced-latte",
+          "name": "មេអំបៅដំឡូងស្វាយ",
+          "price": "២០០០៛ ឡើង",
+          "art": "icedLatte",
+          "img": "2fd010c49633b040e929fc9649aa284f"
+        },
+        {
+          "id": "iced-americano",
+          "name": "Iced Americano",
+          "price": "$3.25",
+          "art": "icedAmericano",
+          "img": null
+        },
+        {
+          "id": "cold-brew",
+          "name": "Cold Brew",
+          "price": "$3.75",
+          "art": "coldBrew",
+          "img": null
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "តម្លៃ 1500៛ ឡើងទៅ",
+      "items": [
+        {
+          "id": "matcha",
+          "name": "Brown Sugar",
+          "price": "១៥០០៛ ឡើងទៅ",
+          "art": "matcha",
+          "img": "fe50cce42d1a388c2e10de1474898a9b"
+        },
+        {
+          "id": "hot-choc",
+          "name": "ផាសិនគ្រីម",
+          "price": "១៥០០៛ ឡើងទៅ",
+          "art": "hotChoc",
+          "img": "b01eeda1ee8dc247cb8739787158f393"
+        },
+        {
+          "id": "imwpql7wius0m",
+          "name": "តែមេអំបៅឡាតេ",
+          "price": "១៥០០៛ ឡើង",
+          "art": null,
+          "img": "1a57b1f847b027d1506adec52441dcc7"
+        },
+        {
+          "id": "imwpqo21jdc58",
+          "name": "សូកូឡា",
+          "price": "១៥០០៛ ឡើង",
+          "art": null,
+          "img": "1243ccc0e03f4b470e3a840554a33a33"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "label": "តម្លៃ 1000៛ ឡើងទៅ",
+      "items": [
+        {
+          "id": "croissant",
+          "name": "តែក្រូចឆ្មា",
+          "price": "១០០០៛ ឡើង",
+          "art": "croissant",
+          "img": "31e7c74c20d779ca7cbe72f71cd768d0"
+        },
+        {
+          "id": "cake",
+          "name": "តែម្ចូរព្រឹក",
+          "price": "១០០០៛ ឡើង",
+          "art": "cake",
+          "img": "24e074f39ffa854ac7074147295f955d"
+        },
+        {
+          "id": "imwpqjpate881",
+          "name": "តែទឹកឃ្មុំ",
+          "price": "១០០០៛ឡើង",
+          "art": null,
+          "img": "0025f45111c8776f74121159f79f9103"
+        },
+        {
+          "id": "imwpqwevdeezz",
+          "name": "តែក្រូចឆ្មា បៃតង",
+          "price": "១០០០៛ឡើងទៅ",
+          "art": null,
+          "img": "611b8f46aefc2e202fc7519486b9192a"
+        }
+      ]
+    }
+  ]
+}
